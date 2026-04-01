@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StayNest | Property details</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-wide">
+  <div class="page-shell">
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-mark">🏠</div>
+        <div>
+          <strong>StayNest</strong>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <button id="authButton" class="ghost-btn">Login</button>
+        <a class="ghost-btn" href="index.html">Back to search</a>
+      </div>
+    </header>
+
+    <main class="detail-grid">
+      <section>
+        <div class="detail-hero">
+          <img id="heroImage" src="static/images/property-1.svg" alt="Property hero image" />
+        </div>
+        <div class="gallery-row" id="galleryRow"></div>
+
+        <div class="detail-info">
+          <div class="detail-tag">Premium choice</div>
+          <h1 id="propertyTitle">Cozy stay</h1>
+          <p class="detail-location" id="propertyLocation">Vizag, Andhra Pradesh</p>
+          <button id="propertyWishlistBtn" class="wishlist-pill">Save to wishlist</button>
+          <div class="rating-pill">
+            <span id="propertyRating">4.8</span>
+            <span>⭐</span>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <article>
+            <h3>About this place</h3>
+            <p id="propertyDescription"></p>
+          </article>
+
+          <article>
+            <h3>Amenities</h3>
+            <ul class="amenities-list" id="amenitiesList"></ul>
+          </article>
+        </div>
+
+        <div class="reviews-card">
+          <div class="section-head">
+            <div>
+              <h2>Ratings & reviews</h2>
+              <p>Comments from guests who stayed here.</p>
+            </div>
+          </div>
+          <div id="reviewsList" class="reviews-list"></div>
+        </div>
+
+        <div class="map-card property-map">
+          <iframe id="propertyMap" title="Property location" loading="lazy"></iframe>
+        </div>
+      </section>
+
+      <aside class="booking-panel glass-soft">
+        <div class="price-block">
+          <span class="tag">Price per night</span>
+          <strong id="propertyPrice">₹2,500</strong>
+        </div>
+        <div class="date-group">
+          <label>Check-in</label>
+          <input id="checkIn" type="date" />
+        </div>
+        <div class="date-group">
+          <label>Check-out</label>
+          <input id="checkOut" type="date" />
+        </div>
+        <div class="total-block">
+          <span>Total</span>
+          <strong id="totalAmount">₹0</strong>
+        </div>
+        <div class="price-breakdown" id="priceBreakdown">
+          <div class="breakdown-row"><span>Nightly rate</span><span id="nightlyRate">₹0</span></div>
+          <div class="breakdown-row"><span>Service fee</span><span id="serviceFee">₹0</span></div>
+          <div class="breakdown-row"><span>Taxes</span><span id="taxAmount">₹0</span></div>
+        </div>
+        <button id="bookNowBtn" class="btn-primary">Book Now</button>
+        <p class="note">Instant booking, free cancellation within 24 hours.</p>
+      </aside>
+    </main>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

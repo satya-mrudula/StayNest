@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StayNest | Sign up</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="auth-card">
+      <div class="auth-top">
+        <div>
+          <p class="eyebrow">Create account</p>
+          <h1>Start your StayNest journey</h1>
+          <p>Simple signup and instant access to your favorite stays.</p>
+        </div>
+        <div class="auth-deco"></div>
+      </div>
+      <form id="signupForm" class="auth-form">
+        <label>Name</label>
+        <input id="signupName" type="text" required placeholder="Your name" />
+        <label>Email</label>
+        <input id="signupEmail" type="email" required placeholder="you@mail.com" />
+        <label>Password</label>
+        <input id="signupPassword" type="password" required placeholder="••••••••" />
+        <button type="submit" class="btn-primary">Sign up</button>
+      </form>
+      <p class="auth-footnote">Already have an account? <a href="login.html">Login</a></p>
+    </section>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

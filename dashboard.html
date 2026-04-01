@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StayNest | Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-mark">🏠</div>
+        <div>
+          <strong>StayNest</strong>
+          <span>Member dashboard</span>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <button id="dashboardHome" class="ghost-btn">Home</button>
+        <button id="logoutBtn" class="ghost-btn">Logout</button>
+      </div>
+    </header>
+
+    <section class="dashboard-grid">
+      <aside class="dashboard-card profile-card">
+        <h2>Your profile</h2>
+        <p class="profile-name" id="profileName">Guest</p>
+        <p class="profile-email" id="profileEmail">not logged in</p>
+        <div class="profile-stats">
+          <div>
+            <span id="bookingsCount">0</span>
+            <p>Bookings</p>
+          </div>
+          <div>
+            <span id="wishlistCount">0</span>
+            <p>Saved properties</p>
+          </div>
+        </div>
+      </aside>
+
+      <section class="dashboard-card bookings-card">
+        <div class="section-head">
+          <div>
+            <h2>My bookings</h2>
+            <p>Track your upcoming stays.</p>
+          </div>
+        </div>
+        <div id="bookingsList" class="dashboard-list"></div>
+      </section>
+
+      <section class="dashboard-card wishlist-card">
+        <div class="section-head">
+          <div>
+            <h2>Wishlist</h2>
+            <p>Your saved favorites.</p>
+          </div>
+        </div>
+        <div id="wishlistList" class="dashboard-list"></div>
+      </section>
+    </section>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
